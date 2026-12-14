@@ -19,5 +19,5 @@ Panel SaaS para ayudar a conductores de República Dominicana a medir la rentabi
 
 ## Publicación
 
-Repositorio previsto: `https://github.com/jorge0180-art/driveprofit-rd`.
+La [demo pública de GitHub Pages](https://jorge0180-art.github.io/driveprofit-rd/) muestra la interfaz estática. Para probar las rutas de la API y su integración con Supabase, ejecuta el servidor local con la configuración descrita arriba.
 
